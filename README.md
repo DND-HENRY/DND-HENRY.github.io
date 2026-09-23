@@ -13,4 +13,4 @@ Examples of how to use the project.
 ### Authors
 
 Henry Julio
-Caleb
+Caleb Feraro
