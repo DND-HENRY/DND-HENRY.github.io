@@ -1,6 +1,6 @@
-# Project Title
+# Linux Command Tool
 
-A short description of what this project does and who it's for.
+A tool used to learn and input the commands of the Linux operating system into the computer for it to perform a specific function and process an output
 
 ## Installation
 
